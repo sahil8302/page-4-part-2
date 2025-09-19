@@ -22,7 +22,8 @@
     align-items: center;
 }
 .container{
-    max-width: 1140px;
+  width: 100%;
+    max-width: 1440px;
     padding-left: 12px;
     padding-right: 12px;
     margin-left: auto;
@@ -32,8 +33,8 @@
 
 .row{
     display: flex;
-    padding-left: -12px;
-    padding-right: -12px;
+   margin-left: 12px;
+   margin-right: 12px;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
@@ -66,14 +67,9 @@ padding-bottom: 48px;
 
     }
 
-    .steps-list {
-      max-width: 660px;
-      
-    }
+    
 
     .steps-list li {
-        max-width: 660px;
-        height: 92px;
       margin-bottom: 18px;
       background-color:#0C0B0B;
       border-radius: 46px;
@@ -82,6 +78,9 @@ padding-bottom: 48px;
       padding-left: 12px;
       cursor: default;
       transition: background-color 0.3s ease;
+      padding-bottom: 18px;
+      padding-top: 18px;
+      padding-right: 12px;
     }
    li:hover .step-number{
     background: linear-gradient(90deg, #FFA800 0%, #F06500 100%);
@@ -94,8 +93,8 @@ color: #fff;
     }
 
     .step-number {
-      width: 71px;
-      height: 71px;
+      width: 51px;
+      height: 51px;
       border-radius: 50%;
       font-weight: 700;
       font-size: 1.2rem;
@@ -106,6 +105,7 @@ color: #fff;
       justify-content: center;
       margin-right: 16px;
       transition: all 0.3s ease;
+      padding: 15px;
     }
 
 
@@ -159,27 +159,19 @@ letter-spacing: 0%;
 
     }
 
-    span{
-      font-family: Poppins;
-font-weight: 400;
-font-style: Regular;
-font-size: 18px;
-color: #FFFFFF;
-line-height: 180%;
-letter-spacing: 0%;
-
+ 
+    img{
+      padding-top: 50px;
+      max-width: 100%;
     }
+ 
 
     .content-right {
-      position: relative;
+      
       display: flex;
       justify-content: center;
     }
-    .content-right img.back-img {
-      width: 100%;
-      border-radius: 20px;
-      box-shadow: 0 0 60px 0 rgb(249 115 22 / 0.6);
-    }
+  
 
    
     @media (max-width: 992px) {
@@ -207,4 +199,6 @@ letter-spacing: 0%;
         margin-bottom: 20px;
         box-shadow: none;
       }
+
+      
     }
